@@ -1,0 +1,6 @@
+0:001:auto:available
+0:002:auto:available
+0:003:truck:available
+1:101:bus:available
+1:102:truck:available
+1:103:auto:available
